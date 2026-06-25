@@ -6,7 +6,7 @@ st.set_page_config(
     layout="centered"
 )
 
-st.title("🏦 Ứng dụng thẩm định khoản vay ngân hàng")
+st.title("🏦 APP CHO VAY ONLINE KHÁCH HÀNG CÁ NHÂN_ĐỀ TÀI 6_Phạm Quang Bảo")
 
 st.write("Nhập thông tin khách hàng để tính DTI, LTV và đưa ra kết luận cho vay.")
 
